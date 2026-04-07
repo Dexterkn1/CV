@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #eef2f5;
+    font-family: 'Inter', sans-serif;
+    color: #1e2a3e;
+    line-height: 1.5;
+    padding: 2rem 1rem;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 32px;
+    box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    transition: all 0.2s;
+}
+
+/* header dengan gradien & foto profil modern */
+.header {
+    background: linear-gradient(135deg, #0f2b3d 0%, #1b4f6e 100%);
+    padding: 2rem 2.5rem;
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.header-info h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 0.3rem;
+}
+
+.header-info .title {
+    font-size: 1rem;
+    font-weight: 500;
+    background: rgba(255,255,255,0.2);
+    display: inline-block;
+    padding: 0.2rem 1rem;
+    border-radius: 40px;
+    backdrop-filter: blur(2px);
+    margin-bottom: 1rem;
+}
+
+.contact-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    margin-top: 0.8rem;
+}
+
+.contact-details a, .contact-details span {
+    color: white;
+    text-decoration: none;
+    font-size: 0.85rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255,255,255,0.1);
+    padding: 5px 12px;
+    border-radius: 40px;
+    transition: 0.2s;
+}
+
+.contact-details a:hover {
+    background: rgba(255,255,255,0.25);
+    transform: translateY(-2px);
+}
+
+.header-avatar {
+    background: white;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 15px 25px -8px rgba(0,0,0,0.3);
+    background: #f4f9fe;
+}
+
+.header-avatar i {
+    font-size: 3.8rem;
+    color: #1b4f6e;
+}
+
+/* isi utama */
+.main-content {
+    padding: 2rem 2.5rem;
+}
+
+/* profil ringkas */
+.profile {
+    background: #f8fafc;
+    padding: 1.2rem 1.5rem;
+    border-radius: 24px;
+    margin-bottom: 2rem;
+    border-left: 5px solid #1b4f6e;
+    font-size: 0.95rem;
+    color: #1e2f3e;
+}
+
+/* grid untuk dua kolom (pengalaman, pendidikan, dll) */
+.two-columns {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    gap: 2rem;
+}
+
+.section {
+    margin-bottom: 2rem;
+}
+
+.section-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+    border-left: 4px solid #1b4f6e;
+    padding-left: 12px;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.section-title i {
+    color: #1b4f6e;
+    font-size: 1.2rem;
+}
+
+.exp-item, .org-item, .edu-item, .training-item, .vol-item, .cert-item {
+    margin-bottom: 1.25rem;
+}
+
+.exp-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+}
+
+.exp-title {
+    color: #0c4e6e;
+}
+
+.exp-date {
+    font-size: 0.75rem;
+    font-weight: 500;
+    background: #e9edf2;
+    padding: 2px 10px;
+    border-radius: 20px;
+    color: #2c3e50;
+}
+
+.exp-company {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #4b6a8b;
+    margin-bottom: 0.5rem;
+}
+
+.exp-desc {
+    font-size: 0.85rem;
+    color: #2c3e4e;
+    padding-left: 0.5rem;
+    border-left: 2px solid #cbd5e1;
+    margin-top: 6px;
+}
+
+.exp-desc ul {
+    padding-left: 1.2rem;
+    margin-top: 4px;
+}
+
+.exp-desc li {
+    margin-bottom: 5px;
+}
+
+.skill-badge {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 0.5rem;
+}
+
+.skill-badge span {
+    background: #e2e8f0;
+    padding: 4px 14px;
+    border-radius: 30px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #1e2a3e;
+}
+
+.skill-badge span i {
+    margin-right: 5px;
+    font-size: 0.7rem;
+    color: #1b4f6e;
+}
+
+.cert-link {
+    font-size: 0.8rem;
+}
+
+hr {
+    margin: 1rem 0;
+    border: 0;
+    height: 1px;
+    background: #e2e8f0;
+}
+
+footer {
+    background: #f1f5f9;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.7rem;
+    color: #5a6e82;
+    border-top: 1px solid #e2edf2;
+}
+
+/* Responsive */
+@media (max-width: 780px) {
+    .two-columns {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+    }
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .contact-details {
+        justify-content: center;
+    }
+    .main-content {
+        padding: 1.5rem;
+    }
+}
